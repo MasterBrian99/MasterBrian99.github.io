@@ -8,6 +8,7 @@ const siteUrl = "https://pasindupramodya.com"
 const {
   title = `${contact.name} — ${contact.title}`,
   description = "Senior Software Engineer building distributed systems, database internals, and compilers in Rust and Go. Based in Colombo.",
+  robots = "index, follow",
 } = Astro.props
 const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href
 ---
@@ -34,7 +35,7 @@ const canonicalUrl = new URL(Astro.url.pathname, siteUrl).href
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content={contact.name} />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={robots} />
 
     <!-- Keywords -->
     <meta

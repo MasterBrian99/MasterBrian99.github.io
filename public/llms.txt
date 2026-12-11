@@ -1,0 +1,19 @@
+# Pasindu Pramodya — System Engineer
+
+> Senior Software Engineer building distributed systems, database internals, and compilers in Rust and Go. Based in Colombo, Sri Lanka.
+
+## Site
+- Home: https://pasindupramodya.com/
+- Blog: https://blog.pasindupramodya.com
+- GitHub: https://github.com/MasterBrian99
+- Contact: mail@pasindupramodya.com
+
+## Sections
+- About: https://pasindupramodya.com/#about
+- Experience: https://pasindupramodya.com/#experience
+- Education: https://pasindupramodya.com/#education
+- Projects: https://pasindupramodya.com/#projects
+- Skills: https://pasindupramodya.com/#skills
+- Writing: https://pasindupramodya.com/#writing
+- Debug Log: https://pasindupramodya.com/#debug-log
+- Contact: https://pasindupramodya.com/#contact

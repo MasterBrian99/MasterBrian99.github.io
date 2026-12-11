@@ -22,7 +22,6 @@ export default defineConfig({
             "weekly"
           ),
           priority: item.url === "https://pasindupramodya.com/" ? 1.0 : 0.8,
-          lastmod: new Date().toISOString(),
         }
       },
     }),
